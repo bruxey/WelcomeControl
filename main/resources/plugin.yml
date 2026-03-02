@@ -1,0 +1,13 @@
+name: WelcomeControl
+version: 1.0
+main: org.example.welcomecontrol.WelcomeControl
+api-version: 1.21
+
+commands:
+  welcome:
+    description: Manage welcome messages
+    usage: /welcome help
+
+permissions:
+  welcome.admin:
+    default: op

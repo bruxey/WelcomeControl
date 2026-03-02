@@ -1,0 +1,6 @@
+enabled: true
+
+messages:
+  join: "&a+ &7%player% &fist beigetreten!"
+  firstjoin: "&6★ &eWillkommen %player%! &7Erstes Mal auf dem Server!"
+  quit: "&c- &7%player% &fhat den Server verlassen!"
